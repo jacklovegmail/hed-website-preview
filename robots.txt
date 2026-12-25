@@ -1,0 +1,32 @@
+User-Agent: *
+Allow: /
+Allow: /llms.txt
+Allow: /llms-full.txt
+Allow: /api/media/file/
+Disallow: /admin
+Disallow: /api/graphql
+Disallow: /api/inquiry
+Disallow: /api/users
+
+User-Agent: Baiduspider
+User-Agent: Googlebot
+User-Agent: Bingbot
+User-Agent: GPTBot
+User-Agent: OAI-SearchBot
+User-Agent: ChatGPT-User
+User-Agent: ClaudeBot
+User-Agent: PerplexityBot
+User-Agent: Google-Extended
+User-Agent: Bytespider
+User-Agent: YisouSpider
+Allow: /
+Allow: /llms.txt
+Allow: /llms-full.txt
+Allow: /api/media/file/
+Disallow: /admin
+Disallow: /api/graphql
+Disallow: /api/inquiry
+Disallow: /api/users
+
+Host: https://www.bjhed.net
+Sitemap: https://www.bjhed.net/sitemap.xml
